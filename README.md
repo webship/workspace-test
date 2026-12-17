@@ -1,17 +1,23 @@
 # @webship.co/workspace-test
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-test) · [GitHub](https://github.com/webship/workspace-test) · [Issues](https://github.com/webship/workspace-test/issues) · [Releases](https://github.com/webship/workspace-test/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/test) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 The **Test** workspace of the [Webship Workspace](https://github.com/webship/workspace) dashboard:
 the `test/` folder (type `sites`), its settings file (`core/config/workspace.test.settings.yml`),
 its commands and its docs, as a plugin.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-test
+bash core/scripts/plugins.sh --require @webship.co/workspace-test
 bash core/scripts/plugins.sh --activate test --with-needs     # puts `test` on the workspaces list of settings.yml
 bash core/scripts/plugins.sh --install test      # the folder, its settings file (once), its commands, its docs (once)
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require test --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The settings file and the docs are placed once and never overwritten: they hold what you put there.
 `--deactivate` takes the workspace off the list; the folder and its content stay.
